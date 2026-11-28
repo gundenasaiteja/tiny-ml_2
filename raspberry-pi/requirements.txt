@@ -1,0 +1,4 @@
+numpy
+pygame
+pyserial
+pillow>=9.1
